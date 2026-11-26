@@ -1,26 +1,25 @@
-# Unity Tools
+# A6Z6 Unity Tools
 
-Unity Tools is a collection of zero-dependency tools and helpers for the Unity Editor that I just cannot live without.
+A collection of zero-dependency tools and helpers for the Unity Editor that I just cannot live without.
 
 ## Installation
 
-Use the Unity package manager [UPM]([https://pip.pypa.io/en/stable/](https://docs.unity3d.com/Manual/upm-ui.html)) to install Unity Tools.
-
-```json
-"com.azeitler.unity-tools": "https://github.com/azeitler/unity-tools.git"
-```
+Use UPM – add to your Unity project's `Packages/manifest.json`:
+   ```json
+   {
+     "dependencies": {
+       "com.azeitler.unity-tools": "0.0.1"
+     }
+   }
+   ```
 
 ## Usage
 
-`GameObject/`
+Reference the `A6Z6.UnityTools` assembly and you're good to go.
 
-## Contributing
+## Author
 
-Pull requests are welcome. For major changes, please open an issue first
-to discuss what you would like to change.
-
-Please make sure to update tests as appropriate.
+Andreas Zeitler, me@azeitler.com
 
 ## License
-
-[MIT](https://choosealicense.com/licenses/mit/)
+Proprietary. See [LICENSE](LICENSE.md) file for details.

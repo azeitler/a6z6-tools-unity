@@ -4,15 +4,19 @@
   "version": "0.0.1",
   "unity": "2018.4",
   "description": "Shortcuts and essentials tools.",
-  "keywords": ["azeitler", "tools", "shortcuts"],
-  "category": "Tools",
+  "repository": "https://github.com/azeitler/unity-tools.git",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/@azeitler"
+  },
+  "keywords": [
+    "azeitler",
+    "tools",
+    "shortcuts"
+  ],
+  "category": "Code",
   "author": {
     "name": "Andreas Zeitler",
     "email": "me@azeitler.com",
     "url": "https://www.azeitler.com"
-  },
-  "dependencies": {
-  },
-  "type": "library",
-  "hideInEditor": false
+  }
 }
